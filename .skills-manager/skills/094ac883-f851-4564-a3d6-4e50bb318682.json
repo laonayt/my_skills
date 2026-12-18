@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "094ac883-f851-4564-a3d6-4e50bb318682",
+  "path": "hunt-html-injection",
+  "path_key": "hunt-html-injection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-html-injection",
+    "branch": null
+  }
+}

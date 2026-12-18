@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f02473fb-e1b8-4a03-84ff-ad1865ff7d33",
+  "path": "hunt-llm-ai",
+  "path_key": "hunt-llm-ai",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-llm-ai",
+    "branch": null
+  }
+}

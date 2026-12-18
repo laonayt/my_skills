@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "728bc0dc-a499-425b-96dd-3d759de5a7f3",
+  "path": "hunt-deserialization",
+  "path_key": "hunt-deserialization",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-deserialization",
+    "branch": null
+  }
+}

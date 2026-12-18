@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d670ca1d-3442-4aa8-8207-434663732632",
+  "path": "archify-review",
+  "path_key": "archify-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/tt-a1i/archify.git",
+    "subpath": ".agents/skills/archify-review",
+    "branch": null
+  }
+}

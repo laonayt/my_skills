@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "69824506-38b1-4845-b619-5fa5b658c853",
+  "path": "hunt-http-smuggling",
+  "path_key": "hunt-http-smuggling",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-http-smuggling",
+    "branch": null
+  }
+}

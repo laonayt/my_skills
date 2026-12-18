@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "167ec780-8f98-4850-9902-aa6f55dbbffd",
+  "path": "bb-methodology",
+  "path_key": "bb-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/bb-methodology",
+    "branch": null
+  }
+}

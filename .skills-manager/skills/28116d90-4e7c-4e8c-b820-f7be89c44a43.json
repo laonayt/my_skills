@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28116d90-4e7c-4e8c-b820-f7be89c44a43",
+  "path": "security-arsenal",
+  "path_key": "security-arsenal",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/security-arsenal",
+    "branch": null
+  }
+}

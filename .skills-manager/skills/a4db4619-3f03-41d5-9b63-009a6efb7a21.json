@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a4db4619-3f03-41d5-9b63-009a6efb7a21",
+  "path": "hunt-shadow-api",
+  "path_key": "hunt-shadow-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-shadow-api",
+    "branch": null
+  }
+}

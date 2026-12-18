@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64e8aeb9-23e3-477e-a461-f62e1c533d46",
+  "path": "report-writing",
+  "path_key": "report-writing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/report-writing",
+    "branch": null
+  }
+}

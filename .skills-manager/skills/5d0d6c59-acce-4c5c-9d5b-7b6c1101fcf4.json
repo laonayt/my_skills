@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5d0d6c59-acce-4c5c-9d5b-7b6c1101fcf4",
+  "path": "okta-attack",
+  "path_key": "okta-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/okta-attack",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2d14b30c-51a3-4b0e-b5d8-706054a3078d",
+  "path": "hunt-ssti",
+  "path_key": "hunt-ssti",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-ssti",
+    "branch": null
+  }
+}

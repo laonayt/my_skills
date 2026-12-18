@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4011e3e1-b07e-4b43-b5f9-2784dc9d4155",
+  "path": "hunt-rag-vector",
+  "path_key": "hunt-rag-vector",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-rag-vector",
+    "branch": null
+  }
+}

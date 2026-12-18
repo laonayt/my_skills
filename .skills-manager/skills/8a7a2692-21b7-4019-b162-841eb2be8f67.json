@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8a7a2692-21b7-4019-b162-841eb2be8f67",
+  "path": "bb-local-toolkit",
+  "path_key": "bb-local-toolkit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/bb-local-toolkit",
+    "branch": null
+  }
+}

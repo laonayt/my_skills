@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "64cdd843-e9b9-450a-b8db-557a3a08bda9",
+  "path": "hunt-dispatch",
+  "path_key": "hunt-dispatch",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-dispatch",
+    "branch": null
+  }
+}

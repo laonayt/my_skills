@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "874b5e74-7a76-4dea-81cd-0f8380896b6f",
+  "path": "evidence-hygiene",
+  "path_key": "evidence-hygiene",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/evidence-hygiene",
+    "branch": null
+  }
+}

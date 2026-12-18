@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c9caf573-a9de-4427-84fa-b1e57167eb4f",
+  "path": "ego-browser",
+  "path_key": "ego-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1499d886-a6dd-467c-aeda-f80920f9b311",
+  "path": "hunt-saml",
+  "path_key": "hunt-saml",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-saml",
+    "branch": null
+  }
+}

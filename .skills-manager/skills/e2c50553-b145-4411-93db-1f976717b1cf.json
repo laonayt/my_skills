@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e2c50553-b145-4411-93db-1f976717b1cf",
+  "path": "bugcrowd-reporting",
+  "path_key": "bugcrowd-reporting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/bugcrowd-reporting",
+    "branch": null
+  }
+}

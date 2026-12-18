@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "84ae9e75-6245-4b91-9e05-c4f0608e0288",
+  "path": "firecrawl-build-interact",
+  "path_key": "firecrawl-build-interact",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/firecrawl/firecrawl",
+    "subpath": "skills/firecrawl-build-interact",
+    "branch": null
+  }
+}

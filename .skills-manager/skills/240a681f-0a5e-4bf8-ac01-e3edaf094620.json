@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "240a681f-0a5e-4bf8-ac01-e3edaf094620",
+  "path": "bug-bounty",
+  "path_key": "bug-bounty",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/bug-bounty",
+    "branch": null
+  }
+}

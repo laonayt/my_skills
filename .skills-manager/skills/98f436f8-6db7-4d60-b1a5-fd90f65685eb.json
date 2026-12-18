@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "98f436f8-6db7-4d60-b1a5-fd90f65685eb",
+  "path": "hunt-oauth",
+  "path_key": "hunt-oauth",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-oauth",
+    "branch": null
+  }
+}

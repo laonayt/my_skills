@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "474a5fb9-46ca-4ec2-b218-e664db6c6b93",
+  "path": "hunt-race-condition",
+  "path_key": "hunt-race-condition",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-race-condition",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "66458a34-a64d-4eeb-a2e4-403fd29d3b65",
+  "path": "simplify-codebase",
+  "path_key": "simplify-codebase",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/tt-a1i/archify.git",
+    "subpath": ".agents/skills/simplify-codebase",
+    "branch": null
+  }
+}

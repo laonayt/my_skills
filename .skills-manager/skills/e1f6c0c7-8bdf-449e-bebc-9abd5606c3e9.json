@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e1f6c0c7-8bdf-449e-bebc-9abd5606c3e9",
+  "path": "hunt-nextjs",
+  "path_key": "hunt-nextjs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-nextjs",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dacaf20d-d752-401f-8ac5-dcec34f1d617",
+  "path": "vmware-vcenter-attack",
+  "path_key": "vmware-vcenter-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/vmware-vcenter-attack",
+    "branch": null
+  }
+}

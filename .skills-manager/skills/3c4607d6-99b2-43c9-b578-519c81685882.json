@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3c4607d6-99b2-43c9-b578-519c81685882",
+  "path": "meme-coin-audit",
+  "path_key": "meme-coin-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/meme-coin-audit",
+    "branch": null
+  }
+}

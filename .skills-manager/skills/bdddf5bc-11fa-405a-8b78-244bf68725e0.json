@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bdddf5bc-11fa-405a-8b78-244bf68725e0",
+  "path": "ios-redteam-pipeline",
+  "path_key": "ios-redteam-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/ios-redteam-pipeline",
+    "branch": null
+  }
+}

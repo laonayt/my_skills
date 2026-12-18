@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ff98c81-673b-4a43-83a1-e5f117a960ee",
+  "path": "firecrawl-build-scrape",
+  "path_key": "firecrawl-build-scrape",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/firecrawl/firecrawl",
+    "subpath": "skills/firecrawl-build-scrape",
+    "branch": null
+  }
+}

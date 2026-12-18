@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "de838b26-b671-4ccc-9a54-238036ccbe3e",
+  "path": "hunt-websocket",
+  "path_key": "hunt-websocket",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-websocket",
+    "branch": null
+  }
+}

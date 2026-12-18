@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9fd075ee-c974-4c97-aec1-bcc0c4810ad4",
+  "path": "hunt-springboot",
+  "path_key": "hunt-springboot",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-springboot",
+    "branch": null
+  }
+}

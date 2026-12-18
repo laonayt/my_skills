@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "496e28db-225b-417f-81ad-3db5ac1b5844",
+  "path": "hunt-cache-poison",
+  "path_key": "hunt-cache-poison",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-cache-poison",
+    "branch": null
+  }
+}

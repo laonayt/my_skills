@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "86895e4b-a779-4268-9a20-bc9f1a6e063c",
+  "path": "recon-scope-triage",
+  "path_key": "recon-scope-triage",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/recon-scope-triage",
+    "branch": null
+  }
+}

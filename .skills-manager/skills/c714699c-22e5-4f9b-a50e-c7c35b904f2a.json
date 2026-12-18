@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c714699c-22e5-4f9b-a50e-c7c35b904f2a",
+  "path": "hunt-clickjacking",
+  "path_key": "hunt-clickjacking",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-clickjacking",
+    "branch": null
+  }
+}

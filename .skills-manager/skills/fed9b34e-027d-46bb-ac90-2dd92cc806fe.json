@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fed9b34e-027d-46bb-ac90-2dd92cc806fe",
+  "path": "hunt-captcha-bypass",
+  "path_key": "hunt-captcha-bypass",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-captcha-bypass",
+    "branch": null
+  }
+}

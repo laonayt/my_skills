@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e8938713-9312-4ec2-b256-55c09fc8f685",
+  "path": "web2-recon",
+  "path_key": "web2-recon",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/web2-recon",
+    "branch": null
+  }
+}

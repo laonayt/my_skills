@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "36456889-bad5-46da-b67a-4dc97289139b",
+  "path": "hunt-ssrf",
+  "path_key": "hunt-ssrf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-ssrf",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3100c764-e96d-4051-91b7-f3e9225e614f",
+  "path": "hunt-xss",
+  "path_key": "hunt-xss",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-xss",
+    "branch": null
+  }
+}

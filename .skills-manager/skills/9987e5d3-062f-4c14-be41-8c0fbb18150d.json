@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9987e5d3-062f-4c14-be41-8c0fbb18150d",
+  "path": "archify-pr",
+  "path_key": "archify-pr",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/tt-a1i/archify.git",
+    "subpath": "archify-pr",
+    "branch": null
+  }
+}

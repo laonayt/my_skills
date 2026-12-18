@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f9d2e7b2-8473-4d74-8db2-d113762a478e",
+  "path": "osint-methodology",
+  "path_key": "osint-methodology",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/osint-methodology",
+    "branch": null
+  }
+}

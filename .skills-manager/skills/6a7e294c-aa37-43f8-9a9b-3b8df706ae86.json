@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6a7e294c-aa37-43f8-9a9b-3b8df706ae86",
+  "path": "offensive-osint",
+  "path_key": "offensive-osint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/offensive-osint",
+    "branch": null
+  }
+}

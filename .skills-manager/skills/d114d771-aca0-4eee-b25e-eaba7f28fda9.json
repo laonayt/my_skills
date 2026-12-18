@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d114d771-aca0-4eee-b25e-eaba7f28fda9",
+  "path": "hunt-business-logic",
+  "path_key": "hunt-business-logic",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-business-logic",
+    "branch": null
+  }
+}

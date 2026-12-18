@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cae4d6a3-5cfe-4bb6-9b67-301e0608cbde",
+  "path": "hunt-nodejs",
+  "path_key": "hunt-nodejs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-nodejs",
+    "branch": null
+  }
+}

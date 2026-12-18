@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "696ee8c1-5075-4f71-ba3c-999145d6ea0c",
+  "path": "test-value",
+  "path_key": "test-value",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/tt-a1i/archify.git",
+    "subpath": ".agents/skills/test-value",
+    "branch": null
+  }
+}

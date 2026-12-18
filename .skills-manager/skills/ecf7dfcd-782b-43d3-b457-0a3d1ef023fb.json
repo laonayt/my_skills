@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecf7dfcd-782b-43d3-b457-0a3d1ef023fb",
+  "path": "mid-engagement-ir-detection",
+  "path_key": "mid-engagement-ir-detection",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/mid-engagement-ir-detection",
+    "branch": null
+  }
+}

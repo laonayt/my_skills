@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "91585637-2302-47c7-a838-cc48da9c05c2",
+  "path": "hunt-aspnet",
+  "path_key": "hunt-aspnet",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-aspnet",
+    "branch": null
+  }
+}

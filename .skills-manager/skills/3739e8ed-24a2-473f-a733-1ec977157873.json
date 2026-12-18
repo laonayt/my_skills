@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3739e8ed-24a2-473f-a733-1ec977157873",
+  "path": "hunt-host-header",
+  "path_key": "hunt-host-header",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-host-header",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a9b3a266-6bf5-4e0f-827b-ff2be3dfa239",
+  "path": "hunt-spa-api",
+  "path_key": "hunt-spa-api",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-spa-api",
+    "branch": null
+  }
+}

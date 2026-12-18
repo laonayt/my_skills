@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a1829531-df01-4b5d-93da-7b4e63131454",
+  "path": "hunt-nosqli",
+  "path_key": "hunt-nosqli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-nosqli",
+    "branch": null
+  }
+}

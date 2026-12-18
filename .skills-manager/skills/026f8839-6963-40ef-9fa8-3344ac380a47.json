@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "026f8839-6963-40ef-9fa8-3344ac380a47",
+  "path": "hunt-file-upload",
+  "path_key": "hunt-file-upload",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-file-upload",
+    "branch": null
+  }
+}

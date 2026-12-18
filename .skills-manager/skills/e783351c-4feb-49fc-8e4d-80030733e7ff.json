@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e783351c-4feb-49fc-8e4d-80030733e7ff",
+  "path": "regression-hunting",
+  "path_key": "regression-hunting",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/regression-hunting",
+    "branch": null
+  }
+}

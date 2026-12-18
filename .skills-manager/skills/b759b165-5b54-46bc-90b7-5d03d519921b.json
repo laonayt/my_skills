@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b759b165-5b54-46bc-90b7-5d03d519921b",
+  "path": "hunt-sharepoint",
+  "path_key": "hunt-sharepoint",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-sharepoint",
+    "branch": null
+  }
+}

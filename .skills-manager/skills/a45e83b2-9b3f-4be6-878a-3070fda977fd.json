@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a45e83b2-9b3f-4be6-878a-3070fda977fd",
+  "path": "web3-audit",
+  "path_key": "web3-audit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/web3-audit",
+    "branch": null
+  }
+}

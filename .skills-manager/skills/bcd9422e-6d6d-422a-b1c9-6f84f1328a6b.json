@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bcd9422e-6d6d-422a-b1c9-6f84f1328a6b",
+  "path": "receiving-code-review",
+  "path_key": "receiving-code-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/obra/superpowers",
+    "subpath": "skills/receiving-code-review",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "dba269e5-b219-4cc7-9a6e-d72203754698",
+  "path": "hunt-forgot-password",
+  "path_key": "hunt-forgot-password",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-forgot-password",
+    "branch": null
+  }
+}

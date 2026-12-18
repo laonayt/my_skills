@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f7d82f28-7acc-428f-9d26-7ce0fb598304",
+  "path": "hunt-misc",
+  "path_key": "hunt-misc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-misc",
+    "branch": null
+  }
+}

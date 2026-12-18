@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "e9544dd9-4134-4c5c-9efd-dcf707ceb902",
+  "path": "hunt-ntlm-info",
+  "path_key": "hunt-ntlm-info",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-ntlm-info",
+    "branch": null
+  }
+}

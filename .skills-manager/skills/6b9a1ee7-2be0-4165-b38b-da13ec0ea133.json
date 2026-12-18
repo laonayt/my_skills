@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6b9a1ee7-2be0-4165-b38b-da13ec0ea133",
+  "path": "hunt-jwt-crypto",
+  "path_key": "hunt-jwt-crypto",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-jwt-crypto",
+    "branch": null
+  }
+}

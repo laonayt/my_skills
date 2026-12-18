@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "61028264-03ff-4c47-8db9-bc5e95106155",
+  "path": "hunt-dom",
+  "path_key": "hunt-dom",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-dom",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "aaf1168e-4937-4051-a976-c89505834adf",
+  "path": "redteam-mindset",
+  "path_key": "redteam-mindset",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/redteam-mindset",
+    "branch": null
+  }
+}

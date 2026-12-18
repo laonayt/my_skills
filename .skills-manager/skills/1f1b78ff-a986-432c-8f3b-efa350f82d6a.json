@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1f1b78ff-a986-432c-8f3b-efa350f82d6a",
+  "path": "redteam-report-template",
+  "path_key": "redteam-report-template",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/redteam-report-template",
+    "branch": null
+  }
+}

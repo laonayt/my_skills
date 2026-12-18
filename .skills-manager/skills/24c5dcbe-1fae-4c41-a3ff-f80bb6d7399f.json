@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "24c5dcbe-1fae-4c41-a3ff-f80bb6d7399f",
+  "path": "hunt-ato",
+  "path_key": "hunt-ato",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-ato",
+    "branch": null
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "scenario_id": "b5f9c92f-d8e2-40d1-9b4c-1792e9dafef5",
+  "skill_id": "06bb429b-5636-41d8-96e7-68a5926bf6ef",
+  "sort_order": 3,
+  "tools": {
+    "antigravity": true,
+    "claude_code": true,
+    "cline": true,
+    "codebuddy": true,
+    "codex": true,
+    "cursor": true,
+    "deepseek_harness": true,
+    "gemini_cli": true,
+    "github_copilot": true,
+    "grok": true,
+    "kimi": true,
+    "minimax_code": true,
+    "omp_agent": true,
+    "opencode": true,
+    "pi": true,
+    "windsurf": true,
+    "workbuddy": false
+  }
+}

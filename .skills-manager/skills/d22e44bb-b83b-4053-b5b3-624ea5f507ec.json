@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d22e44bb-b83b-4053-b5b3-624ea5f507ec",
+  "path": "cloud-iam-deep",
+  "path_key": "cloud-iam-deep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/cloud-iam-deep",
+    "branch": null
+  }
+}

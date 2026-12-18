@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c42694c3-57ad-446d-a18f-138d7b5dbec7",
+  "path": "hunt-open-redirect",
+  "path_key": "hunt-open-redirect",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-open-redirect",
+    "branch": null
+  }
+}

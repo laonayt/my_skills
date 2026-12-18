@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e91c16e-7dfc-48a6-abb5-3db509b3e07b",
+  "path": "hunt-rce",
+  "path_key": "hunt-rce",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-rce",
+    "branch": null
+  }
+}

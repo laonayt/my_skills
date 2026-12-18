@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "a3312f82-6a10-452b-9a44-3e7eda6f21df",
+  "name": "逆向",
+  "description": null,
+  "icon": "flask-conical",
+  "sort_order": 999
+}

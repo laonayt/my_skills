@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1c221499-fa03-43af-8112-19f78ac6badb",
+  "path": "agent-browser",
+  "path_key": "agent-browser",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "vercel-labs/agent-browser/agent-browser",
+    "subpath": "skills/agent-browser",
+    "branch": null
+  }
+}

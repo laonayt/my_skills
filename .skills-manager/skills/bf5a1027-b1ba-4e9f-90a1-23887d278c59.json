@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bf5a1027-b1ba-4e9f-90a1-23887d278c59",
+  "path": "hunt-mfa-bypass",
+  "path_key": "hunt-mfa-bypass",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-mfa-bypass",
+    "branch": null
+  }
+}

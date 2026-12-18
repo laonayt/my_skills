@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3af38a99-cd93-4831-9ffd-f470562bbce7",
+  "path": "hunt-api-misconfig",
+  "path_key": "hunt-api-misconfig",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-api-misconfig",
+    "branch": null
+  }
+}

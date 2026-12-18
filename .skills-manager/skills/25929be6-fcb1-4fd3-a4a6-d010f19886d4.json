@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25929be6-fcb1-4fd3-a4a6-d010f19886d4",
+  "path": "hunt-tls-network",
+  "path_key": "hunt-tls-network",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-tls-network",
+    "branch": null
+  }
+}

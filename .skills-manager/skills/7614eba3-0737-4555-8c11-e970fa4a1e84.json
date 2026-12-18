@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7614eba3-0737-4555-8c11-e970fa4a1e84",
+  "path": "apk-redteam-pipeline",
+  "path_key": "apk-redteam-pipeline",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/apk-redteam-pipeline",
+    "branch": null
+  }
+}

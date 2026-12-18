@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60548765-fc60-4fc1-bb36-b709c534fb4e",
+  "path": "hunt-fintech-graphql",
+  "path_key": "hunt-fintech-graphql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-fintech-graphql",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3b4fb3bf-6db5-4384-bf09-04c7867366c8",
+  "path": "hunt-grpc",
+  "path_key": "hunt-grpc",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-grpc",
+    "branch": null
+  }
+}

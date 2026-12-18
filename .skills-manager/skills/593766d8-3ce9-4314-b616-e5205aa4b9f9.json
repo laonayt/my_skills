@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "593766d8-3ce9-4314-b616-e5205aa4b9f9",
+  "path": "m365-entra-attack",
+  "path_key": "m365-entra-attack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/m365-entra-attack",
+    "branch": null
+  }
+}

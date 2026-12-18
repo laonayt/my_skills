@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cfaf6aa8-ab33-40b1-af13-c25449952cc2",
+  "path": "hunt-idor",
+  "path_key": "hunt-idor",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-idor",
+    "branch": null
+  }
+}

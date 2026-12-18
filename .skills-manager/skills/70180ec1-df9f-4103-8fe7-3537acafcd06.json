@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "70180ec1-df9f-4103-8fe7-3537acafcd06",
+  "path": "hunt-brute-force",
+  "path_key": "hunt-brute-force",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-brute-force",
+    "branch": null
+  }
+}

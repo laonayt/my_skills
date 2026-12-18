@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8c9d5fb1-93c9-439e-93e1-c354c845eaec",
+  "path": "hunt-session",
+  "path_key": "hunt-session",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-session",
+    "branch": null
+  }
+}

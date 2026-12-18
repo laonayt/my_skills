@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10736266-6679-4bd6-a7bc-8c12af1d6dae",
+  "path": "hunt-exceptional-conditions",
+  "path_key": "hunt-exceptional-conditions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-exceptional-conditions",
+    "branch": null
+  }
+}

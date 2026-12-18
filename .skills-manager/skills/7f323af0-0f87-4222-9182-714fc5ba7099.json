@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7f323af0-0f87-4222-9182-714fc5ba7099",
+  "path": "hunt-sqli",
+  "path_key": "hunt-sqli",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/hunt-sqli",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9b6e2cd9-ea4f-466b-9cc1-458147fc65e1",
+  "path": "triage-validation",
+  "path_key": "triage-validation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/triage-validation",
+    "branch": null
+  }
+}

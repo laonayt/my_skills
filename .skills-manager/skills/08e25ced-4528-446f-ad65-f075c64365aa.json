@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "08e25ced-4528-446f-ad65-f075c64365aa",
+  "path": "exploit-completion",
+  "path_key": "exploit-completion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/elementalsouls/Claude-BugHunter",
+    "subpath": "skills/exploit-completion",
+    "branch": null
+  }
+}
